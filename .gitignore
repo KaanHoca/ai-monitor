@@ -1,0 +1,33 @@
+# Swift Package Manager / derleme çıktıları
+.build/
+build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+Package.resolved.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Ortam değişkenleri ve gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+credentials*.json
+secrets*
+
+# Sistem / editör
+.DS_Store
+.vscode/
+.idea/
+*.swp
